@@ -9,7 +9,7 @@ Plataforma acadêmica de cursos com quatro perfis: Aluno, Mentor, Gestor e Admin
 ## Como as partes se conectam
 
 ```text
-Navegador ou desktop
+Navegador, Android ou desktop
         ↓ HTTPS / JSON
 API em C# (.NET 10) no Azure App Service
         ↓ SQL
@@ -27,13 +27,14 @@ O site usa HTML, CSS e JavaScript sem framework. O desktop do Administrador usa 
 | `Banco/` | Scripts SQL para criar ou atualizar a estrutura. |
 | `Conteudos/` | Catálogo e manifesto dos materiais dos cursos. |
 | `output/pdf/cursos/` | PDFs organizados por curso, usados como materiais. |
+| [`TechLearnAcademy.AndroidJsNative/`](TechLearnAcademy.AndroidJsNative/) | APK 1.2, projeto Android Studio, fontes comentados em Java e JavaScript e guia de leitura. |
 | `TechLearnAcademy.Desktop.Recuperado/` | Código C# reconstruído do executável desktop nativo entregue. |
 | `TechLearnAcademy.UnitTests/`, `TechLearnAcademy.Tests/` e `Testes/` | Teste unitário xUnit e verificações do projeto. |
 | `Diagramas/` e `Documentacao/` | Diagramas UML, relatório e guias. |
 
-Para consultar no GitHub: [código da API](TechLearnAcademy.Api/), [páginas do site](TechLearnAcademy.Web/wwwroot/), [código do desktop](TechLearnAcademy.Desktop.Recuperado/), [scripts do banco](Banco/), [diagramas editáveis no Astah](Diagramas/TechLearnAcademy-Diagramas-simples.asta), [imagens dos diagramas](Diagramas/Imagens/) e [PDFs dos cursos](output/pdf/cursos/). Esses arquivos estão versionados no ramo `main`.
+Para consultar no GitHub: [código da API](TechLearnAcademy.Api/), [páginas do site](TechLearnAcademy.Web/wwwroot/), [código do desktop](TechLearnAcademy.Desktop.Recuperado/), [código e APK Android](TechLearnAcademy.AndroidJsNative/), [scripts do banco](Banco/), [diagramas editáveis no Astah](Diagramas/TechLearnAcademy-Diagramas-simples.asta), [imagens dos diagramas](Diagramas/Imagens/) e [PDFs dos cursos](output/pdf/cursos/). Esses arquivos estão versionados no ramo `main`.
 
-O protótipo antigo `TechLearnAcademy.Desktop/` foi retirado da árvore atual do Git; seus arquivos permanecem no PC e no histórico. `TechLearnAcademy.Mobile/` também é um protótipo antigo com WebView e não corresponde ao aplicativo Android nativo distribuído. O projeto-fonte original do aplicativo Android nativo não foi encontrado; o APK continua disponível na [página de aplicativos](https://techlearn-proj-pim-hyayf7cehyd3edfq.westus3-01.azurewebsites.net/aplicativos.html). O código do desktop recuperado compila, mas não preserva os comentários nem a formatação originais.
+O protótipo antigo `TechLearnAcademy.Desktop/` foi retirado da árvore atual do Git; seus arquivos permanecem no PC e no histórico. `TechLearnAcademy.Mobile/` também é um protótipo antigo com WebView e não corresponde ao aplicativo Android nativo distribuído. O projeto Android nativo e o APK 1.2 estão na [pasta do aplicativo Android](TechLearnAcademy.AndroidJsNative/). O código do desktop recuperado compila, mas não preserva os comentários nem a formatação originais.
 
 ## Diagramas UML
 
@@ -62,6 +63,6 @@ Os arquivos publicados do site e a DLL da API foram conferidos com a cópia do A
 
 Veja também [arquitetura e POO](Documentacao/orientacao-a-objetos.md), [banco](Documentacao/banco.md), [API atual](TechLearnAcademy.Api/API-LEIA-ME.md), [site atual](TechLearnAcademy.Web/README-Web.md), [requisitos históricos](Documentacao/requisitos.md) e [aplicativos](APLICATIVOS-LEIA-ME.md).
 
-O PDF em `Documentacao/TechLearnAcademy-PIMIV.pdf` foi atualizado em 08/11/2026 com o teste unitário e a modelagem completa do banco. Para a entrega, mantenha o Word principal e o PDF sincronizados e confira todas as páginas da exportação final. O APK e os ZIPs distribuídos pelo site não constam desta árvore Git; os links de download estão em `aplicativos.html`.
+O PDF em `Documentacao/TechLearnAcademy-PIMIV.pdf` foi atualizado em 08/11/2026 com o teste unitário e a modelagem completa do banco. Para a entrega, mantenha o Word principal e o PDF sincronizados e confira todas as páginas da exportação final. O [APK 1.2 da entrega acadêmica](TechLearnAcademy.AndroidJsNative/TechLearnAcademy-Android-JavaScript-Nativo-1.2.apk?raw=true) está versionado junto aos fontes Android.
 
 Para explicar os commits e o fluxo de trabalho, leia [Git e GitHub para a banca](Documentacao/git-e-github-para-banca.md).

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+  xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- Permite acessar a API da plataforma pela internet. -->
+  <uses-permission
+    android:name="android.permission.INTERNET" />
+  <!-- Aplica o tema, inicia o motor JavaScript e exige conexões de rede criptografadas. -->
+  <application
+    android:label="@string/app_name"
+    android:theme="@style/TemaTechLearn"
+    android:icon="@drawable/icone"
+    android:allowBackup="false"
+    android:usesCleartextTraffic="false"
+    android:resizeableActivity="true"
+    android:enableOnBackInvokedCallback="false"
+    android:name="br.com.techlearn.academy.Aplicacao">
+    <activity
+      android:name=".AvaliacaoActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".AvaliacaoFormActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".CadastroActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".CertificadosActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".ChamadoFormActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".ChamadosActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".ConversaActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".CursoActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".CursoFormActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".CursosActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".LoginActivity"
+      android:exported="true"
+      android:configChanges="orientation|screenSize|keyboardHidden">
+      <intent-filter>
+        <action
+          android:name="android.intent.action.MAIN" />
+        <category
+          android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <activity
+      android:name=".MaterialActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".MentoriaActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".ModuloActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".ModuloFormActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".PainelActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".PdfActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".PerfilActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".QuestaoActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".RecuperarActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".RelatoriosActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".ResultadosActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".UsuarioActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".UsuariosActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+    <activity
+      android:name=".DocumentosActivity"
+      android:exported="false"
+      android:configChanges="orientation|screenSize|keyboardHidden" />
+  </application>
+</manifest>

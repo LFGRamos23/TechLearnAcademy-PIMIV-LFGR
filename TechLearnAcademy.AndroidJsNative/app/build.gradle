@@ -1,0 +1,88 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'br.com.techlearn.academy'
+    compileSdk 36
+    buildToolsVersion '36.0.0'
+
+    // Define a identidade do APK e as versões do Android usadas para instalação e compatibilidade.
+    defaultConfig {
+        applicationId 'br.com.techlearn.academy.javascript.nativo'
+        minSdk 26
+        targetSdk 35
+        versionCode 3
+        versionName '1.2-privacidade'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildTypes {
+        debug {
+            // Permite validar o novo APK sem remover a instalação anterior.
+            applicationIdSuffix '.revisao'
+            versionNameSuffix '-teste'
+            resValue 'string', 'app_name', 'TechLearn Academy JS Nativo XP'
+        }
+    }
+
+    // Inclui nos recursos do APK o JavaScript produzido durante a compilação.
+    sourceSets.main.assets.srcDir(layout.buildDirectory.dir('generated/assets/javascript'))
+}
+
+// Usa o mesmo motor Rhino nos testes locais e no aplicativo.
+dependencies {
+    implementation files('../dependencias/rhino-1.7.15.1.jar')
+}
+
+// O arquivo editável permanece em JavaScript; o APK recebe a versão compatível com Rhino.
+def arquivoJavaScript = file('src/main/javascript/techlearn.js')
+def pastaAssets = layout.buildDirectory.dir('generated/assets/javascript')
+def transpilarJavaScript = tasks.register('transpilarJavaScript', Exec) {
+    inputs.file(arquivoJavaScript)
+    inputs.files(rootProject.file('transpilar.cjs'), rootProject.file('dependencias/typescript/typescript.js'))
+    outputs.dir(pastaAssets)
+    doFirst { pastaAssets.get().asFile.mkdirs() }
+    commandLine providers.gradleProperty('nodeExecutable').getOrElse('node'),
+        rootProject.file('transpilar.cjs').absolutePath,
+        rootProject.file('dependencias/typescript/typescript.js').absolutePath,
+        arquivoJavaScript.absolutePath,
+        new File(pastaAssets.get().asFile, 'techlearn.js').absolutePath
+}
+
+tasks.named('preBuild').configure { dependsOn(transpilarJavaScript) }
+
+// Estes testes executam a mesma ponte e o mesmo motor incluídos no aplicativo.
+def compilarTesteMotor = tasks.register('compilarTesteMotor', JavaCompile) {
+    source rootProject.file('testes/TesteMotorJs.java'), file('src/main/java/br/com/techlearn/academy/MotorJs.java')
+    classpath = files(rootProject.file('dependencias/rhino-1.7.15.1.jar'))
+    destinationDirectory = layout.buildDirectory.dir('testes-motor/classes')
+    sourceCompatibility = '1.8'
+    targetCompatibility = '1.8'
+    options.encoding = 'UTF-8'
+}
+
+tasks.register('testarMotorJs', JavaExec) {
+    dependsOn(transpilarJavaScript, compilarTesteMotor)
+    classpath = files(compilarTesteMotor.flatMap { it.destinationDirectory }, rootProject.file('dependencias/rhino-1.7.15.1.jar'))
+    mainClass = 'br.com.techlearn.academy.TesteMotorJs'
+    args new File(pastaAssets.get().asFile, 'techlearn.js').absolutePath
+}
+
+tasks.named('check').configure { dependsOn('testarMotorJs') }
+
+// A chave permanece fora dos fontes; a assinatura release é opcional no computador de build.
+def arquivoChave = providers.environmentVariable('TECHLEARN_KEYSTORE')
+if (arquivoChave.isPresent()) {
+    android.signingConfigs.create('entrega') {
+        storeFile file(arquivoChave.get())
+        storePassword providers.environmentVariable('TECHLEARN_KEYSTORE_PASSWORD').get()
+        keyAlias providers.environmentVariable('TECHLEARN_KEY_ALIAS').getOrElse('techlearn-js')
+        keyPassword providers.environmentVariable('TECHLEARN_KEYSTORE_PASSWORD').get()
+    }
+    android.buildTypes.release.signingConfig = android.signingConfigs.entrega
+}

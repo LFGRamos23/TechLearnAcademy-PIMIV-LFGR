@@ -14,11 +14,12 @@ O ZIP publicado no Azure contém o executável, `servidor.txt` e um manual, mas 
 
 ## Aplicativo Android
 
-- **Distribuição:** APK na mesma [página de aplicativos](https://techlearn-proj-pim-hyayf7cehyd3edfq.westus3-01.azurewebsites.net/aplicativos.html).
-- **Tecnologia da versão entregue:** telas nativas Android.
-- **Código-fonte:** não foi encontrado nas pastas atuais do projeto. O arquivo `TechLearnAcademy.Mobile/` é um protótipo .NET MAUI com WebView e **não** gera o APK nativo entregue.
+- **APK da entrega:** [TechLearn Academy Android 1.2](TechLearnAcademy.AndroidJsNative/TechLearnAcademy-Android-JavaScript-Nativo-1.2.apk?raw=true).
+- **Código comentado:** [guia e projeto Android Studio](TechLearnAcademy.AndroidJsNative/).
+- **Tecnologia:** telas nativas em Java e lógica em JavaScript executada pelo Rhino. Os dados são consultados pela API REST.
+- **Ambiente:** Android 8 (API 26) ou superior. Para recompilar, siga as [instruções do pacote](TechLearnAcademy.AndroidJsNative/LEIA-ME.md).
 
-Não apresente o código MAUI como se fosse o código do APK. Para alterar o aplicativo Android nativo, é necessário recuperar o projeto-fonte original ou reconstruí-lo a partir do APK, identificando o resultado como reconstrução.
+A pasta `TechLearnAcademy.Mobile/` guarda o protótipo em .NET MAUI. O código usado para estudar a variante JS Nativo está em `TechLearnAcademy.AndroidJsNative/`.
 
 ## Explicação curta para a banca
 

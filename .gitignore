@@ -18,6 +18,7 @@ publicacao/
 *.apk
 *.bin
 !TechLearnAcademy.Web/wwwroot/aplicativos/TechLearnAcademy-Android.apk
+!TechLearnAcademy.AndroidJsNative/TechLearnAcademy-Android-JavaScript-Nativo-1.2.apk
 *.br
 *.gz
 *.log

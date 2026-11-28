@@ -1,0 +1,2 @@
+// Fixa para todos os módulos a versão do plugin Android usada no projeto.
+plugins { id 'com.android.application' version '8.11.1' apply false }

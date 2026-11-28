@@ -1,0 +1,147 @@
+{
+  "versao": "2026-11-15",
+  "atualizacao": "15 de novembro de 2026",
+  "contato": "[informar e-mail de contato]",
+  "responsavel": "[informar responsável institucional pelo projeto]",
+  "documentos": [
+    {
+      "id": "privacidade",
+      "titulo": "Política de Privacidade",
+      "resumo": "Saiba quais informações são utilizadas pela TechLearn Academy, por que são necessárias e como solicitar atendimento sobre seus dados.",
+      "secoes": [
+        {
+          "titulo": "1. Sobre esta política",
+          "paragrafos": [
+            "A TechLearn Academy é uma plataforma acadêmica de cursos desenvolvida em contexto universitário. Esta política abrange o site, a API e o aplicativo Android. Responsável institucional: [informar responsável institucional pelo projeto]. Não se atribui ao projeto uma empresa, um CNPJ ou um encarregado de dados que não tenham sido formalmente definidos.",
+            "Esta é uma adequação básica aos princípios da Lei Geral de Proteção de Dados Pessoais (LGPD). Os responsáveis pelo projeto devem definir e documentar a base legal adequada a cada finalidade e revisar este texto antes de ampliar o uso da plataforma. A concordância com os documentos não representa autorização genérica para qualquer tratamento de dados."
+          ]
+        },
+        {
+          "titulo": "2. Dados coletados e campos obrigatórios",
+          "paragrafos": [
+            "No cadastro pessoal são obrigatórios nome, e-mail, senha, confirmação da senha e a confirmação de leitura e concordância com estes documentos. O nome identifica a pessoa no perfil, nos atendimentos e nos certificados. O e-mail identifica a conta e permite autenticação, comunicação operacional e recuperação de acesso. A senha protege o acesso; sua confirmação apenas evita erros de digitação e não é armazenada como um segundo dado de senha.",
+            "Telefone e gênero são opcionais. O telefone é um contato adicional fornecido voluntariamente no perfil; o sistema não depende dele para autenticar, matricular, avaliar ou emitir certificados e não realiza envio automático de SMS. O gênero serve apenas à autodescrição voluntária no perfil. A descrição da opção Outro também é facultativa. Esses dados não alteram permissões, notas, XP ou acesso aos cursos e podem ser deixados em branco ou removidos do perfil.",
+            "Durante o uso são registrados identificador e perfil de acesso, matrícula, módulos estudados, progresso, tentativas, respostas e notas das avaliações, pontos de experiência (XP), orientações, chamados, mensagens e dados de certificados. A concordância no autocadastro é registrada com a versão dos documentos e a data. No cadastro institucional, a confirmação é registrada para quem opera o cadastro, sem atribuí-la à pessoa destinatária da conta. Registros anteriores não recebem um aceite presumido.",
+            "O funcionamento técnico também envolve cookies de sessão no navegador, tokens de autenticação no aplicativo e registros operacionais do servidor, que podem conter endereço IP, data, rota acessada e informações de falha. Não inclua em chamados ou mensagens dados sensíveis ou documentos pessoais que não sejam necessários ao atendimento."
+          ]
+        },
+        {
+          "titulo": "3. Finalidades de utilização",
+          "paragrafos": [
+            "Os dados são utilizados para criar e autenticar a conta, organizar o perfil e suas permissões, oferecer cursos e materiais, registrar matrícula e progresso, corrigir avaliações, manter o histórico de tentativas, apresentar XP, permitir orientações e chamados, analisar solicitações e emitir ou conferir certificados no contexto do projeto.",
+            "Informações técnicas ajudam a identificar falhas, proteger sessões e investigar uso indevido. O projeto não utiliza esses dados para vender cadastros, direcionar publicidade comportamental ou discriminar pessoas pelo gênero. Qualquer finalidade nova deve ser informada previamente e ter sua base legal avaliada."
+          ]
+        },
+        {
+          "titulo": "4. Senhas, armazenamento e proteção",
+          "paragrafos": [
+            "A senha é tratada com hash criptográfico e valor aleatório individual (salt). A implementação utiliza PBKDF2 e não oferece função de visualizar ou recuperar a senha original. Na recuperação de acesso é definida uma nova senha mediante código temporário; a senha anterior não é enviada por e-mail.",
+            "O serviço utiliza infraestrutura Microsoft Azure para hospedagem e banco de dados. A região da infraestrutura e as condições aplicáveis a eventual tratamento fora do Brasil devem ser documentadas pelos responsáveis: [confirmar regiões de hospedagem e banco e mecanismo de transferência internacional aplicável].",
+            "Entre as medidas implementadas estão conexão HTTPS na publicação, controle de acesso por perfil, sessão com validade, hash de senha e consultas parametrizadas ao banco. Cookies de autenticação do site são HttpOnly. Nenhum sistema é imune a incidentes; os responsáveis devem manter configurações, atualizações e rotinas de proteção compatíveis com os riscos, inclusive para cópias de segurança."
+          ]
+        },
+        {
+          "titulo": "5. Acesso e compartilhamento necessário",
+          "paragrafos": [
+            "Pessoas autorizadas nos perfis de Mentor, Gestor e Administrador acessam as informações necessárias às suas atribuições, conforme as permissões da plataforma. Isso pode incluir acompanhamento acadêmico, atendimento, gestão de contas e análise de certificados.",
+            "Prestadores de infraestrutura e, quando configurado, o serviço de envio de e-mail podem processar as informações necessárias ao funcionamento. Também poderá haver atendimento a obrigação legal ou solicitação válida de autoridade competente. O acesso deve ser limitado à finalidade informada, com proteção adequada e sem divulgação indiscriminada. Materiais externos abertos por link seguem também as regras do respectivo serviço.",
+            "O site integra o recurso de acessibilidade VLibras, que estabelece conexão com um serviço externo. Esse carregamento pode disponibilizar informações técnicas da conexão ao prestador, conforme suas próprias regras. A equipe do projeto deve avaliar e documentar esse uso junto aos demais prestadores."
+          ]
+        },
+        {
+          "titulo": "6. Tempo de retenção",
+          "paragrafos": [
+            "Os dados são mantidos enquanto a conta e a atividade educacional justificarem seu uso, considerando conclusão dos cursos, conferência de certificados, atendimento de solicitações, exercício de direitos e obrigações aplicáveis. Encerrar ou suspender uma conta não apaga automaticamente todos os históricos.",
+            "Quando deixarem de ser necessários e não houver motivo legítimo de conservação, os dados devem ser eliminados ou anonimizados. O projeto ainda deve formalizar os prazos específicos, a revisão periódica e o ciclo de descarte de cópias de segurança: [definir prazos e rotina de retenção do projeto]. Uma solicitação de exclusão será analisada também à luz das hipóteses legais de conservação, sem promessa de apagamento imediato de todos os registros."
+          ]
+        },
+        {
+          "titulo": "7. Direitos e solicitações do titular",
+          "paragrafos": [
+            "Você pode solicitar informações sobre a existência e a utilização de seus dados, consultar os registros que lhe dizem respeito e pedir correção de informações incorretas ou incompletas. Também pode solicitar anonimização, bloqueio ou exclusão de dados excessivos ou tratados irregularmente, e portabilidade quando cabível e regulamentada.",
+            "Quando o tratamento depender de consentimento, é possível pedir sua revogação e a exclusão correspondente, respeitadas as hipóteses legais de conservação. Você também pode pedir esclarecimentos sobre compartilhamentos, sobre a possibilidade de recusar consentimento e suas consequências e, quando aplicável, revisão de decisões exclusivamente automatizadas que afetem seus interesses.",
+            "Nome, e-mails e dados opcionais podem ser corrigidos na área Meu perfil. Para solicitar cópia, exclusão ou outra providência, utilize o canal de contato abaixo. Os responsáveis poderão confirmar a identidade de forma proporcional e explicar eventual necessidade de conservar determinados registros. Os direitos podem ser exercidos sem cobrança, nos termos aplicáveis, e permanecem os canais de petição perante a ANPD."
+          ]
+        },
+        {
+          "titulo": "8. Contato e atualização",
+          "paragrafos": [
+            "Canal externo do projeto: [informar e-mail de contato]. Enquanto esse dado institucional não estiver preenchido, pessoas autenticadas podem usar Chamados / Ajuda e ouvidoria para encaminhar a solicitação ao perfil responsável. Não envie sua senha nesse atendimento.",
+            "Última atualização: 15 de novembro de 2026. Versão dos documentos: 2026-11-15. Alterações relevantes serão informadas na plataforma. Este texto não substitui avaliação jurídica específica nem representa certificação de conformidade integral com a LGPD."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "termos",
+      "titulo": "Termos de Uso",
+      "resumo": "Conheça as condições para utilizar a conta, os cursos, as avaliações, os atendimentos e os certificados da TechLearn Academy.",
+      "secoes": [
+        {
+          "titulo": "1. Finalidade educacional e concordância",
+          "paragrafos": [
+            "A TechLearn Academy é uma iniciativa acadêmica universitária destinada ao estudo e à demonstração de recursos de uma plataforma de cursos. O acesso não representa promessa de emprego, remuneração, habilitação profissional ou reconhecimento oficial de formação.",
+            "Antes de concluir o autocadastro, leia estes Termos de Uso e a Política de Privacidade e marque a confirmação obrigatória. A leitura pode ser feita antes de criar uma conta. Esse registro não afasta os direitos assegurados pela legislação nem autoriza tratamento de dados sem finalidade adequada. Responsável institucional: [informar responsável institucional pelo projeto]."
+          ]
+        },
+        {
+          "titulo": "2. Conta e informações cadastradas",
+          "paragrafos": [
+            "O autocadastro cria uma conta de Aluno. Contas de Mentor e Gestor são criadas pelos perfis autorizados, conforme as regras da plataforma. Quem realiza um cadastro institucional deve informar à pessoa titular a existência destes documentos; a criação por terceiros não é registrada como se fosse concordância pessoal do titular.",
+            "Forneça nome e e-mail corretos, mantenha seus dados atualizados e utilize apenas contas às quais tenha direito de acesso. Telefone e gênero são facultativos. Não compartilhe a senha, não se passe por outra pessoa e avise o projeto se identificar acesso indevido. A pessoa usuária responde por suas condutas, observada a legislação aplicável."
+          ]
+        },
+        {
+          "titulo": "3. Cursos, materiais e propriedade intelectual",
+          "paragrafos": [
+            "O acesso aos conteúdos depende de curso ativo, matrícula quando exigida e permissões do perfil. Os materiais podem incluir textos, documentos PDF e links para serviços externos. Conteúdos, disponibilidade e organização podem ser corrigidos ou atualizados durante o desenvolvimento acadêmico.",
+            "Os direitos sobre textos, imagens, código e materiais pertencem aos respectivos autores ou titulares, conforme suas licenças. O acesso para estudo não transfere esses direitos nem permite redistribuição comercial ou remoção de créditos sem autorização ou hipótese legal. Ao disponibilizar conteúdo, a pessoa responsável deve ter direito ou autorização para utilizá-lo."
+          ]
+        },
+        {
+          "titulo": "4. Avaliações, progresso e reinício",
+          "paragrafos": [
+            "As avaliações devem ser respondidas pela pessoa matriculada, conforme as instruções apresentadas. Na configuração atual, a aprovação exige nota mínima 6, equivalente a 60% de acertos, nas avaliações exigidas. O envio é vinculado à tentativa do curso e não pode ser livremente alterado depois da correção.",
+            "A plataforma registra respostas, notas, tentativas e conclusão dos módulos. Em caso de reprovação, o reinício do curso inicia uma nova tentativa e zera o progresso correspondente; os resultados anteriores permanecem no histórico. O andamento depende das regras de acesso e aprovação verificadas pela API.",
+            "O XP é uma pontuação interna de acompanhamento da aprendizagem. A concessão depende das regras do servidor e da conclusão aprovada; reiniciar ou repetir um curso não garante nova pontuação. XP e níveis não são dinheiro, crédito financeiro ou título profissional."
+          ]
+        },
+        {
+          "titulo": "5. Certificados",
+          "paragrafos": [
+            "A solicitação de certificado depende da conclusão e aprovação dos requisitos do curso. A emissão é analisada pelo Gestor e pode ser recusada com motivo. O registro emitido identifica a participação ou conclusão no contexto deste projeto acadêmico.",
+            "O certificado não equivale automaticamente a diploma, registro profissional ou reconhecimento pelo Ministério da Educação. Sua aceitação para atividade complementar ou outra finalidade depende dos critérios da instituição que o recebe. Não altere nomes, códigos, carga horária ou demais dados para simular uma emissão válida."
+          ]
+        },
+        {
+          "titulo": "6. Chamados e convivência",
+          "paragrafos": [
+            "Use os chamados para dúvidas, orientações, ouvidoria, solicitações e problemas de acesso, conforme o destino disponível ao seu perfil. Descreva o necessário de forma respeitosa. Os atendimentos podem ser atribuídos a responsáveis e encerrados quando concluídos; não há promessa de atendimento imediato ou em prazo que não tenha sido definido pelo projeto.",
+            "São proibidos fraude, uso da conta de terceiros, tentativa de contornar avaliações ou permissões, acesso não autorizado a dados, exploração de falhas, envio de arquivos maliciosos, assédio, discriminação, ameaças, spam e publicação de conteúdo ilícito ou sem autorização. Não utilize os canais para expor dados pessoais desnecessários de outras pessoas."
+          ]
+        },
+        {
+          "titulo": "7. Disponibilidade e responsabilidades",
+          "paragrafos": [
+            "O projeto pode sofrer interrupções por manutenção, desenvolvimento, conexão, hospedagem ou falhas técnicas. Não é garantida disponibilidade contínua. A equipe deve procurar corrigir problemas e comunicar alterações relevantes, dentro das condições do projeto.",
+            "A responsabilidade de cada parte será avaliada conforme sua atuação e a legislação aplicável. Estes termos não afastam obrigações legais, direitos do titular de dados ou responsabilidade por práticas indevidas. Serviços externos abertos por links têm regras próprias; verifique suas condições antes de fornecer informações a esses serviços."
+          ]
+        },
+        {
+          "titulo": "8. Suspensão, encerramento e alterações",
+          "paragrafos": [
+            "Perfis autorizados podem suspender uma conta em caso de uso indevido, risco à segurança ou descumprimento destes termos, preservando os registros necessários e a possibilidade de solicitar esclarecimentos. O encerramento solicitado pelo titular e eventuais pedidos de exclusão serão analisados conforme a Política de Privacidade e as obrigações aplicáveis.",
+            "Os termos podem ser atualizados para refletir alterações da plataforma ou dos requisitos aplicáveis. A versão e a data ficarão visíveis, e mudanças relevantes deverão ser comunicadas. Uma nova finalidade de tratamento de dados exige avaliação própria; a simples atualização do texto não substitui essa análise."
+          ]
+        },
+        {
+          "titulo": "9. Contato e data",
+          "paragrafos": [
+            "Contato do projeto: [informar e-mail de contato]. Pessoas autenticadas também podem utilizar Chamados / Ajuda e ouvidoria. Última atualização: 15 de novembro de 2026. Versão: 2026-11-15.",
+            "Este conteúdo foi preparado como adequação básica de um projeto universitário e deve ser validado pelos responsáveis institucionais. Não constitui consultoria jurídica definitiva."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+// Define onde o Gradle procura os plugins da compilação.
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+// Centraliza os repositórios que fornecem dependências aos módulos.
+dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
+rootProject.name = 'TechLearnAcademy'
+include ':app'

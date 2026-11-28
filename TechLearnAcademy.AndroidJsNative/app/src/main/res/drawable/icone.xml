@@ -1,0 +1,6 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Desenha o ícone em camadas vetoriais para manter a nitidez em diferentes densidades. -->
+    <path android:fillColor="#112e48" android:pathData="M0,0h48v48h-48z"/>
+    <path android:fillColor="#ffffff" android:pathData="M9,12h30v6h-12v22h-6v-22h-12z"/>
+    <path android:fillColor="#20b8ad" android:pathData="M31,23h8v17h-8z"/>
+</vector>

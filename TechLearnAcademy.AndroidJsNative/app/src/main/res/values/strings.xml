@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TechLearn Academy JS Nativo</string>
+    <string name="entrando">Entrando...</string>
+    <string name="entrar">Entrar</string>
+    <!-- Os marcadores numerados fixam a posição dos dados nas mensagens traduzíveis. -->
+    <string name="alternativa_avaliacao">%1$s) %2$s</string>
+    <string name="titulo_conversa">#%1$d · %2$s</string>
+    <string name="detalhes_conversa">Solicitante: %1$s\nResponsável: %2$s\nSituação: %3$s</string>
+    <string name="pdf_atual">PDF atual: %1$s. Se não escolher outro, o arquivo será mantido.</string>
+    <string name="pdf_selecionado">PDF selecionado. O tamanho e o conteúdo serão conferidos no envio.</string>
+    <string name="pagina_pdf">Página %1$d de %2$d</string>
+    <!-- Define o tema nativo e as cores das barras do sistema. -->
+    <style name="TemaTechLearn" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#087f83</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#112e48</item>
+        <item name="android:navigationBarColor">#112e48</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

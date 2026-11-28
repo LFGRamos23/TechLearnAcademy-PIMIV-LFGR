@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Usa ícones escuros na barra de navegação clara a partir da API 27. -->
+    <style name="TemaTechLearn" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#087f83</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#112e48</item>
+        <item name="android:navigationBarColor">#f3f6fa</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

@@ -5,3 +5,5 @@
 *.jpg binary
 *.jpeg binary
 *.docx binary
+
+TechLearnAcademy.AndroidJsNative/dependencias/** linguist-vendored
